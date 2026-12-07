@@ -318,7 +318,7 @@ body{overflow:hidden;height:100vh;height:100dvh}
         <a class="btn" id="wg" href="#">Send to groom’s side</a>
         <a class="btn" id="wb" href="#">Send to bride’s side</a>
         <p class="note" id="rnote">This opens WhatsApp with your message ready. Tap Send there to complete your RSVP. Nothing is sent until you do.</p>
-        <p class="callrow">Prefer to call? <a href="tel:+8801708450440">Groom’s side 01708-450440</a><br><a href="tel:+8801713035086">Bride’s side 01713-035086</a></p>
+        <p class="callrow">Prefer to call? <a href="tel:+8801708450440">Groom’s side 01708-450440</a><br><a href="tel:+8801796887832">Bride’s side Nirzhora :+8801796887832</a></p>
       </div>
     </section>
 
@@ -2715,7 +2715,7 @@ function closeLb(){lb.hidden=true}
 lb.addEventListener('click',closeLb);addEventListener('keydown',function(e){if(e.key==='Escape')closeLb()});
 
 /* RSVP via WhatsApp */
-var GROOM='8801708450440',BRIDE='8801713035086',att='',rn=document.getElementById('rn'),rm=document.getElementById('rm'),err=document.getElementById('rerr'),attg=document.getElementById('attg'),wg=document.getElementById('wg'),wb=document.getElementById('wb');
+var GROOM='12035034950',BRIDE='8801796887832',att='',rn=document.getElementById('rn'),rm=document.getElementById('rm'),err=document.getElementById('rerr'),attg=document.getElementById('attg'),wg=document.getElementById('wg'),wb=document.getElementById('wb');
 function build(){var m='Assalamu Alaikum! This is '+rn.value.trim()+'. '+(att==='yes'?'I will be attending':'Unfortunately I am unable to attend')+' the wedding reception of Iraj & Nirzhora on 1 January 2027.';var x=rm.value.trim();return x?m+'\n\n'+x:m}
 function waUrl(n){return 'https://wa.me/'+n+'?text='+encodeURIComponent(build())}
 function sync(){wg.href=waUrl(GROOM);wb.href=waUrl(BRIDE)}
